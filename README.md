@@ -1,5 +1,9 @@
 # HONGS LAB Claude Skills
 
+> 책 〈클로드 스킬 가이드〉 — [예스24에서 보기](https://www.yes24.com/product/goods/199636519)
+>
+> 독자 단톡방 「AI 책쓰기: 집필의 기술」 — [카카오톡 오픈채팅 참여](https://open.kakao.com/o/ghqbvP0h)
+
 홍작가(홍순성)가 1인 기업·콘텐츠 제작·강의용으로 설계한 Claude 스킬 모음입니다. 글쓰기, 책쓰기, 강의 자료, 리서치 등의 작업을 자동화합니다.
 
 ## 다운로드 방법
