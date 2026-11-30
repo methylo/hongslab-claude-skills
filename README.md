@@ -95,3 +95,7 @@ MIT License. 자유롭게 사용·수정·재배포 가능합니다.
 - 2026-09-23: `write-content` 갱신 — 내장 문체 사본(`hongstyle.md`)을 제거하고 `hong-voice-reference` 호출로 전환. 발행 포맷(페북·카톡 평문)과 출력 규칙 추가
 - 2026-09-23: `voice-note-writing` v3.5.1, `hong-voice-reference` v1.6.0 배포
 - 2026-05-28: 저장소 생성, write-content 스킬 초기 배포
+
+---
+
+**다른 스킬 보기**: 홍작가가 배포한 스킬 전체 목록은 [github.com/methylo](https://github.com/methylo)에 있습니다.
